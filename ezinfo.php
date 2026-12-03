@@ -12,6 +12,7 @@ class nxc_content_class_diffInfo
 		return array(
 			'Name'      => 'NXC Shows the differences in the content classes for Live/Test installations',
 			'Version'   => '1.0',
+			'Official status'   => 'Approved',
 			'Author'    => 'SD / NXC International SA',
 			'Copyright' => 'Copyright &copy; ' . date( 'Y' ). ' <a href="http://nxc.no" target="blank">NXC Consulting</a>'
 		);
